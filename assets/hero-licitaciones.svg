@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Ilustracion de revision de licitaciones publicas">
+  <rect width="1200" height="700" fill="#1b6f5d"/>
+  <path d="M0 512c122-68 224-82 343-42 119 41 206 134 356 119 150-16 206-130 323-153 73-15 129 10 178 43v221H0z" fill="#e7b84b" opacity=".9"/>
+  <path d="M95 123h455c24 0 44 20 44 44v326c0 24-20 44-44 44H95c-24 0-44-20-44-44V167c0-24 20-44 44-44z" fill="#f7faf8"/>
+  <path d="M91 123h463c22 0 40 18 40 40v55H51v-55c0-22 18-40 40-40z" fill="#124c43"/>
+  <circle cx="111" cy="172" r="14" fill="#e0643a"/>
+  <circle cx="154" cy="172" r="14" fill="#e7b84b"/>
+  <circle cx="197" cy="172" r="14" fill="#6ebf8b"/>
+  <rect x="106" y="270" width="370" height="24" rx="12" fill="#cbd7d1"/>
+  <rect x="106" y="330" width="430" height="24" rx="12" fill="#cbd7d1"/>
+  <rect x="106" y="390" width="300" height="24" rx="12" fill="#cbd7d1"/>
+  <rect x="765" y="107" width="255" height="392" rx="28" fill="#f7faf8"/>
+  <rect x="801" y="164" width="183" height="28" rx="14" fill="#cbd7d1"/>
+  <rect x="801" y="232" width="143" height="28" rx="14" fill="#cbd7d1"/>
+  <rect x="801" y="300" width="183" height="28" rx="14" fill="#cbd7d1"/>
+  <rect x="801" y="368" width="112" height="28" rx="14" fill="#cbd7d1"/>
+  <path d="M668 448l64-64 45 45 116-116 43 43-159 159-109-109z" fill="#6ebf8b"/>
+  <circle cx="1048" cy="532" r="87" fill="#124c43"/>
+  <path d="M1011 529l28 30 59-71" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

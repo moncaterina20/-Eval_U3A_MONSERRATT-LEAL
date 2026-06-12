@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Licitaciones en línea</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra-superior">
+    <div>
+      <p class="etiqueta">Mercado Público</p>
+      <h1>Licitaciones en línea</h1>
+    </div>
+    <span class="insignia">Proyecto de Frontend</span>
+  </header>
+
+  <main>
+    <section class="presentacion">
+      <div class="texto-presentacion">
+        <h2>Encuentra licitaciones de forma rápida</h2>
+        <p>Elige una fecha y un estado para revisar las licitaciones publicadas en Mercado Público.</p>
+      </div>
+      <form id="searchForm" class="panel-busqueda">
+        <label>
+          Fecha
+          <input id="dateInput" type="date" required>
+        </label>
+
+        <label>
+          Estado
+          <select id="statusInput">
+            <option value="publicada">Publicada</option>
+            <option value="cerrada">Cerrada</option>
+            <option value="desierta">Desierta</option>
+            <option value="adjudicada">Adjudicada</option>
+            <option value="revocada">Revocada</option>
+            <option value="suspendida">Suspendida</option>
+          </select>
+        </label>
+
+        <button type="submit">Buscar licitaciones</button>
+      </form>
+    </section>
+
+    <section class="resumen" aria-label="Resumen de resultados">
+      <article>
+        <span id="totalCount">0</span>
+        <p>Total encontradas</p>
+      </article>
+      <article>
+        <span id="visibleCount">0</span>
+        <p>Mostradas ahora</p>
+      </article>
+      <article>
+        <span id="sourceLabel">API</span>
+        <p>Datos desde</p>
+      </article>
+    </section>
+
+    <section class="barra-filtro">
+      <label>
+        Buscar dentro de los resultados
+        <input id="filterInput" type="search" placeholder="Ejemplo: computador, municipalidad o código">
+      </label>
+      <button id="clearButton" type="button">Borrar filtro</button>
+    </section>
+
+    <section>
+      <div class="titulo-seccion">
+        <h2>Licitaciones disponibles</h2>
+        <p id="statusMessage">Selecciona los datos de búsqueda para comenzar.</p>
+      </div>
+      <div id="results" class="resultados"></div>
+    </section>
+  </main>
+
+  <dialog id="detailDialog">
+    <div class="encabezado-dialogo">
+      <h2 id="dialogTitle">Detalle de la licitación</h2>
+      <button id="closeDialog" type="button" aria-label="Cerrar">&times;</button>
+    </div>
+    <div id="dialogContent" class="contenido-dialogo"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
